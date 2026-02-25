@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amerish Institute</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f0f1b;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* Animated Background */
+body::before{
+  content:"";
+  position:fixed;
+  width:200%;
+  height:200%;
+  background:radial-gradient(circle,#8e2de2 0%,transparent 40%),
+  radial-gradient(circle,#00f2fe 0%,transparent 40%);
+  background-size:50% 50%;
+  animation:moveBG 10s linear infinite;
+  z-index:-1;
+  opacity:0.15;
+}
+@keyframes moveBG{
+  0%{transform:translate(0,0);}
+  50%{transform:translate(-25%,-25%);}
+  100%{transform:translate(0,0);}
+}
+
+/* HEADER */
+header{
+  text-align:center;
+  padding:60px 20px;
+  background:linear-gradient(135deg,#00f2fe,#8e2de2);
+  color:#fff;
+  border-bottom:5px solid #00f2fe;
+}
+header img{
+  height:90px;
+}
+header h1{
+  font-size:36px;
+  font-weight:800;
+  margin-top:15px;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:15px;
+  background:#000;
+}
+nav a{
+  text-decoration:none;
+  color:#fff;
+  position:relative;
+}
+nav a::after{
+  content:"";
+  position:absolute;
+  width:0%;
+  height:2px;
+  bottom:-5px;
+  left:0;
+  background:#00f2fe;
+  transition:0.4s;
+}
+nav a:hover::after{
+  width:100%;
+}
+
+/* HERO */
+.hero{
+  height:80vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+.hero h2{
+  font-size:48px;
+  font-weight:800;
+}
+.hero span{
+  color:#00f2fe;
+}
+.hero button{
+  margin-top:30px;
+  padding:15px 40px;
+  border:none;
+  border-radius:40px;
+  background:linear-gradient(90deg,#00f2fe,#8e2de2);
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.4s;
+}
+.hero button:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 30px #8e2de2;
+}
+
+/* SECTIONS */
+section{
+  padding:100px 10%;
+  text-align:center;
+}
+
+.glass{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(15px);
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 0 40px rgba(0,255,255,0.1);
+  transition:0.4s;
+}
+.glass:hover{
+  transform:translateY(-10px);
+}
+
+.glass-2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-top: 40px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 0 40px rgba(0,255,255,0.1);
+    transition:0.4s;
+}
+
+.glass-1{
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+    border-radius:15px;
+    transition:0.4s;
+}
+.glass-1:hover{
+    transform:translateY(-8px);
+}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  margin-top:40px;
+}
+.gallery img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  border-radius:15px;
+  transition:0.5s;
+}
+.gallery img:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 30px #00f2fe;
+}
+
+/* MENTOR */
+.mentor img{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid #00f2fe;
+  transition:0.5s;
+}
+.mentor img:hover{
+  transform:rotate(8deg) scale(1.1);
+}
+
+/* CONTACT */
+.contact p{
+  margin:10px 0;
+  font-size:18px;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25d366;
+  color:#fff;
+  padding:15px 18px;
+  border-radius:50%;
+  font-size:22px;
+  text-decoration:none;
+  box-shadow:0 0 20px #25d366;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#000;
+  margin-top:50px;
+}
+
+@media(max-width:768px){
+  .hero h2{font-size:32px;}
+  .glass-2{grid-template-columns:repeat(1,1fr);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="5-removebg-preview.png">
+  <h1>Amerish Institute of English Language</h1>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#mentor">Mentor</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  <h2>Build Your <span>Confidence</span><br>Through English</h2>
+  <button onclick="window.open('https://forms.gle/PwPdedUGa8ZRDgto8')">Get Admission</button>
+</div>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+  <h2>About Institute</h2>
+  <div class="glass">
+    <p>
+      Amerish Institute is one of the most trusted English institutes in Barhalganj.
+      We provide Spoken English, Grammar, Interview Preparation, Public Speaking
+      and Personality Development training with practical sessions.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Our Mission</h2>
+  <div class="glass">
+    <p>
+      Our mission is to empower students with the confidence to communicate fluently
+      in English, opening doors to academic, professional, and personal success.
+      With interactive classes, real-life practice sessions, and modern teaching
+      methods, we ensure that learning English becomes both effective and enjoyable.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Why Choose Us?</h2>
+  <div class="glass">
+    <p>
+      Over the years, Amerish Institute has helped hundreds of learners transform
+      their communication skills. Whether you are a beginner or looking to polish
+      your fluency, we provide customized guidance to meet your goals.
+    </p>
+    <p>
+      Join us today and take the first step towards building a brighter future
+      through the power of English.
+    </p>
+  </div>
+</section>
+
+<section id="courses">
+  <h2 style="color:#ffcc00;">Courses Offered</h2>
+  <div class="glass-2">
+    <div class="glass-1"><h3>Spoken English</h3><p>Improve fluency and confidence in everyday communication.</p></div>
+    <div class="glass-1"><h3>Grammar Mastery</h3><p>Learn English grammar in a simple and practical way.</p></div>
+    <div class="glass-1"><h3>Interview Preparation</h3><p>Crack job interviews with confidence and professionalism.</p></div>
+    <div class="glass-1"><h3>Public Speaking</h3><p>Develop stage presence and impactful communication skills.</p></div>
+    <div class="glass-1"><h3>Personality Development</h3><p>Enhance your overall personality and soft skills.</p></div>
+    <div class="glass-1"><h3>Writing Skills</h3><p>Master effective writing for academics and professionals.</p></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Seminar & Mock Classes</h2>
+  <div class="gallery">
+    <img src="1.jpeg">
+    <img src="2.jpeg">
+    <img src="4.jpeg">
+    <img src="6.jpeg">
+    <img src="7.jpeg">
+    <img src="9.jpeg">
+  </div>
+</section>
+
+<section id="mentor">
+  <h2>Our Mentor</h2>
+  <div class="glass mentor">
+    <img src="rajanish.png">
+    <h3>Rajnish Sir</h3>
+    <p>Founder & Director</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="glass contact">
+    <p>📍 College Road, Barhalganj, Gorakhpur</p>
+    <p>📞 +91 9889155588</p>
+  </div>
+</section>
+
+<a href="https://wa.me/919889155588" class="whatsapp">💬</a>
+
+<footer>
+  © 2026 Amerish Institute | All Rights Reserved
+</footer>
+
+</body>
+</html>
